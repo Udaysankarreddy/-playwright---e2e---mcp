@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "demo": "npx playwright test tests/functional/login.spec.ts --headed",
-    "login": "npx playwright test tests/demo/mytest.spec.ts --headed"
+    "login": "npx playwright test tests/demo/mytest.spec.ts --headed",
+    "apt": "npx playwright test tests/functional/make.aptmt.spec.ts --headed"
   },
   "keywords": [],
   "author": "",
