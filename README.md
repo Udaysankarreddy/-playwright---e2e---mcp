@@ -164,3 +164,5 @@ Run these commands after creating both files, reviewing changes and ensuring oth
 - Playwright: https://playwright.dev/docs/intro
 - Playwright MCP: https://github.com/microsoft/playwright-mcp
 - Model Context Protocol: https://modelcontextprotocol.io/
+
+url - https://katalon-demo-cura.herokuapp.com/
